@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f4d0f,100:76B900&text=Ahmed%20Mohamed%20Khalaf&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Software%20Developer&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="Ahmed Mohamed Khalaf: AI Engineer and Software Developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:27F584,50:26FF79,100:5AF2C9&text=Ahmed%20Mohamed%20Khalaf&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Software%20Developer&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="Ahmed Mohamed Khalaf: AI Engineer and Software Developer"/>
 </p>
 
 <p align="center">
@@ -85,6 +85,14 @@ struct Engineer {
 
 </details>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph.svg">
+    <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph.svg"/>
+  </picture>
+</p>
+
 ## 🧰 Tech Stack
 
 <p align="center">
@@ -142,14 +150,7 @@ struct Engineer {
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph.svg">
-    <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/ZVAXEROWS/ZVAXEROWS/output/breakout-contribution-graph.svg"/>
-  </picture>
-</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0d1117,50:1f4d0f,100:76B900" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:27F584,50:26FF79,100:5AF2C9" width="100%" alt=""/>
 </p>
