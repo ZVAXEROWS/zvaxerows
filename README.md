@@ -138,7 +138,7 @@ struct Engineer {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://bishoy-github-readme-stats.vercel.app/api/top-langs/?username=ZVAXEROWS&hide=html,css,makefile,cmake,jupyter%20notebook&langs_count=8&layout=compact&hide_border=true&bg_color=0d1117&title_color=76B900&text_color=c9d1d9" height="190" alt="Most used languages"/>
+  <img src="https://bishoy-github-readme-stats.vercel.app/api/top-langs/?username=ZVAXEROWS&hide=html,css,makefile,cmake,jupyter,javascript,typescript%20notebook&langs_count=8&layout=compact&hide_border=true&bg_color=0d1117&title_color=76B900&text_color=c9d1d9" height="190" alt="Most used languages"/>
   <img src="https://streak-stats.demolab.com?user=ZVAXEROWS&hide_border=true&background=0D1117&ring=76B900&fire=76B900&currStreakLabel=76B900&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" height="190" alt="GitHub contribution streak"/>
 </p>
 
